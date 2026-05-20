@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Para Maye ❤️</title>
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+    href="./style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- INTRO -->
+    <!-- ========================= -->
+
+    <section class="intro-screen"
+    id="introScreen">
+
+        <h1 class="intro-text">
+            Preparé algo especial para ti...
+        </h1>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FONDO -->
+    <!-- ========================= -->
+
+    <div class="background"></div>
+
+    <div class="stars"></div>
+
+    <div class="hearts"></div>
+
+    <canvas id="confetti"></canvas>
+
+    <!-- ========================= -->
+    <!-- BOTON MUSICA -->
+    <!-- ========================= -->
+
+    <button class="music-btn"
+    id="musicBtn">
+
+        🎵
+
+    </button>
+
+    <!-- ========================= -->
+    <!-- MUSICA -->
+    <!-- ========================= -->
+
+    <audio id="music" loop>
+
+        <source
+        src="sergequadrado-ethereal-uplifting-loop-275529.mp3"
+        type="audio/mp3">
+
+    </audio>
+
+    <!-- ========================= -->
+    <!-- PORTADA -->
+    <!-- ========================= -->
+
+    <section class="container"
+    id="home">
+
+        <h1 class="title">
+            Hay algo que quiero decirte...
+        </h1>
+
+        <p class="subtitle">
+            Y creo que esta es la mejor forma de hacerlo.
+        </p>
+
+        <button id="openBtn">
+            Abrir ❤️
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- HISTORIA -->
+    <!-- ========================= -->
+
+    <section class="story hidden"
+    id="story">
+
+        <h2 id="typingText"></h2>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MINI DECISION -->
+    <!-- ========================= -->
+
+    <section class="choice hidden"
+    id="choice">
+
+        <h1>
+            ¿Lista para continuar, Maye? ✨
+        </h1>
+
+        <div class="buttons">
+
+            <button id="readyBtn">
+                Sí ❤️
+            </button>
+
+            <button id="obvioBtn">
+                Obvio 😌
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- ESTRELLAS -->
+    <!-- ========================= -->
+
+    <section class="message-stars hidden"
+    id="messageStars">
+
+        <h1>
+            Toca las estrellas ✨
+        </h1>
+
+        <p class="star-message"
+        id="starMessage">
+
+            🌸
+
+        </p>
+
+        <div class="click-stars">
+
+            <span class="magic-star">
+                ⭐
+            </span>
+
+            <span class="magic-star">
+                ⭐
+            </span>
+
+            <span class="magic-star">
+                ⭐
+            </span>
+
+            <span class="magic-star">
+                ⭐
+            </span>
+
+        </div>
+
+        <button id="nextToLetter">
+            Continuar 💌
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CARTA -->
+    <!-- ========================= -->
+
+    <section class="letter-section hidden"
+    id="letterSection">
+
+        <p class="memory-text">
+            “Hay personas que llegan y cambian todo sin darse cuenta...” ✨
+        </p>
+
+        <div class="letter"
+        id="letter">
+
+            <div class="letter-front">
+
+                💌
+
+                <p>
+                    Abrir carta
+                </p>
+
+            </div>
+
+            <div class="letter-inside">
+
+                <h2>
+                    Para ti ❤️
+                </h2>
+
+                <p>
+                    No sé exactamente cuándo pasó...
+                    pero empecé a pensar mucho en ti.
+                </p>
+
+                <p>
+                    Me haces sentir tranquilo,
+                    feliz y emocionado al mismo tiempo.
+                </p>
+
+                <p>
+                    Me encanta cómo me haces sentir,
+                    cómo sonríes
+                    y la tranquilidad que me das.
+                </p>
+
+                <p>
+                    Y honestamente...
+                    me gustaría intentar algo bonito contigo.
+                </p>
+
+                <button id="continueBtn">
+                    Continuar ❤️
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- REGALO -->
+    <!-- ========================= -->
+
+    <section class="gift-section hidden"
+    id="giftSection">
+
+        <div class="gift-box"
+        id="giftBox">
+
+            🎁
+
+        </div>
+
+        <h2>
+            Toca la caja sorpresa ✨
+        </h2>
+
+        <p class="gift-message hidden"
+        id="giftMessage">
+
+            Me encantas muchísimo ❤️
+
+        </p>
+
+        <button class="hidden"
+        id="goGame">
+
+            Una última cosa 👀
+
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MINI JUEGO -->
+    <!-- ========================= -->
+
+    <section class="game hidden"
+    id="game">
+
+        <h1>
+            Atrapa el corazón ❤️
+        </h1>
+
+        <div id="movingHeart">
+            ❤️
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PREGUNTA -->
+    <!-- ========================= -->
+
+    <section class="question hidden"
+    id="question">
+
+        <p class="before-question">
+            Y después de todo esto...
+            solo quería preguntarte algo ✨
+        </p>
+
+        <h1 class="pulse">
+            ¿Quieres ser mi novia? ❤️
+        </h1>
+
+        <div class="buttons">
+
+            <button id="yesBtn"
+            class="yes-glow">
+
+                Sí ❤️
+
+            </button>
+
+            <button id="noBtn">
+
+                No 🙈
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FINAL -->
+    <!-- ========================= -->
+
+    <section class="final hidden"
+    id="final">
+
+        <h1>
+            ❤️
+        </h1>
+
+        <h2 class="final-text">
+            Ahora oficialmente tengo a la niña más bonita ❤️
+        </h2>
+
+        <p class="final-subtext">
+            Gracias por llegar a mi vida, Maye ✨
+        </p>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
